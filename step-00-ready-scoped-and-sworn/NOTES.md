@@ -14,20 +14,24 @@ Design call: **How will you keep this bootcamp apart from the rest of your digit
 | Date | Decision | Options I considered | Who decided | Why | What would change it |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-30 | 1) For my accounts, I will make a new email addresss just for this bootcamp , and will login with thet email in all the services , 2) i will keep my passwords and keys in a seperate /secrets file , 3) i will not use this laptop to anyone other than be ,becuase in this laptop the ethical hacking lap is opened , 4) if i find a weakness in a real system by acciden , i will not penetrate it unless getting the permission and scope from the user , i will report it to the company (design call) | Email: 1) a new email just for this bootcamp (chosen), 2) using my everyday email for all the services (turned down) | Me | EVERY DAY EMAIL , I AM DOOMED , BOOT Cmp only ,i am safe. The cost: THAT IS A CUMBERSOME WORK | if my family needs the laptop for some urgent work |
+| 2026-12-30 | Change to 3): my family will get , guest account , and that will be standar | 1) not to give my laptop, 2) a new user in my laptop, with password (chosen) | Me | they cant reach my files or the lab | |
+| 2026-12-30 | Change to 2): my own passwords go in a password manager | 1) a seperate /secrets file, 2) a password manager (chosen) | Me | because it is locked and encrypted | |
 
 ## My computer
 
 Read with a read-only command on 2026-12-30: Windows 11 Pro, 64-bit; Intel Core i5-1135G7 (4 cores); 15.7 GB memory; 169.1 GB free on C:. Set-up path: Windows, with WSL2 and Docker Desktop.
 
+Lab engine, checked on 2026-12-30: Ubuntu 26.04 on WSL2; Docker 29.5.3, reachable from Ubuntu, with 7.6 GiB (8.2 GB) of memory; Node 22.22.1 and Git 2.53.0 in Ubuntu. No `.wslconfig`: Docker already has about 8 GB.
+
 ## Readiness checks
 
 | Check | Result | What I need to learn |
 | --- | --- | --- |
-| Git and GitHub Desktop | | |
-| Files and folders | | |
-| Reading a short TypeScript function | | |
-| IP addresses and ports | | |
-| Working with my agent | | |
+| Git and GitHub Desktop | Partly: commit and tag nearly right; push and the check for secrets missed | What a push does; checking for secrets before a commit |
+| Files and folders | Passed | How to tell a relative path from an absolute one (explained after the check) |
+| Reading a short TypeScript function | Partly: input and overall purpose right; the bug missed | Reading conditions exactly (`!== 4`, `<= 256`); what `boolean` means |
+| IP addresses and ports | Not yet: one private address found (10.0.5.7); the other, port 443 and /24 missed | Private address ranges, common ports, what /24 means (about 1 hour, before step 1) |
+| Working with my agent | Passed | Nothing for now |
 
 ## What I did and how to repeat it
 

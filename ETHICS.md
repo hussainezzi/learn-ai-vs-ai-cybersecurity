@@ -29,7 +29,7 @@ This page is a plain-language summary, not legal advice. If you aren't sure whet
 
 I have read this page and `SCOPE.md`. I will follow every rule above in this bootcamp and after it. I understand that breaking a rule fails the bootcamp, and that the law where I live applies to me whatever this page says.
 
-- **Name:**
-- **GitHub username:**
-- **Country, and its computer-crime law:**
-- **Date:**
+- **Name:*Hussain Ezzi*
+- **GitHub username:*hussainezzi*
+- **Country, and its computer-crime law:*PECA*
+- **Date:*30/12/2026*
